@@ -21,9 +21,8 @@ export default function PaywallPage() {
   }, [router]);
 
   const handlePurchase = () => {
-    // Simular compra - em produção, integrar com gateway de pagamento
-    localStorage.setItem('hasPurchased', 'true');
-    router.push('/resultado');
+    // Redirecionar para o link de pagamento do Stripe
+    window.location.href = 'https://buy.stripe.com/cNifZif18eyT4qD9Ke63K00';
   };
 
   if (!quizData) {
